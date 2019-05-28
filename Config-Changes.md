@@ -4,12 +4,14 @@ New settings with a reference to the old one.
 
 Format for old is `; setting in config | command line flag` with `---` meaning it doesn't exist
 
+Format for the new ones is the same in the config and in command line, with short flags in parentheses, and all settings prefixed by groups. ie `factomd -app.home=path -p2p.port=8123 -log.level=debug`
+
 ```
 [app]
 ; Network + --- | -net + -customnet
 Network (-n): MAIN, TEST, LOCAL or a custom value. def MAIN
 ; HomeDir | -factomhome
-HomeDir (-h): path to the location where all files are kept, default blank
+Home (-h): path to the location where all files are kept, default blank for ~/.factom/m2/
 ; DirectoryBlockInSeconds | -blktime
 BlockTime (-b): time in seconds of directory block, default 600
 ; --- | -faulttimeout
